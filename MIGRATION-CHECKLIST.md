@@ -25,7 +25,7 @@ A systematic checklist for migrating dependencies or functionality across crates
 
 ## Post-Migration
 
-- [ ] Run `cargo check` (not just `cargo build` — faster feedback)
+- [ ] Run `cargo check` (not just `cargo build`; faster feedback)
 - [ ] Run `cargo clippy -- -D warnings`
 - [ ] Run full test suite
 - [ ] Verify no unwrap() in library code

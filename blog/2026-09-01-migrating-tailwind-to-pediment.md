@@ -186,7 +186,7 @@ For components you've built, replace Tailwind color and spacing classes with tok
 ## Before and After: A Card Component
 
 ```tsx
-// Before — hardcoded Tailwind values
+// Before; hardcoded Tailwind values
 function UserCard(props) {
   return (
     <div class="bg-gray-800 border border-gray-700 rounded-lg p-6 shadow-lg">
@@ -204,7 +204,7 @@ function UserCard(props) {
   );
 }
 
-// After — Pediment tokens
+// After; Pediment tokens
 function UserCard(props) {
   return (
     <div class="bg-[var(--bg-card)] border border-[var(--border)] rounded-[var(--radius-md)] p-[var(--space-fluid-md)] shadow-[var(--shadow-elevation-3)]">

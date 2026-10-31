@@ -1,4 +1,4 @@
-# npm Publishing — Status & Decisions (pediment + starlight families)
+# npm Publishing: Status & Decisions (pediment + starlight families)
 
 ## Blocker (single)
 
@@ -15,7 +15,7 @@ done
 # starlight family (see naming decisions below first)
 ```
 
-## pediment family — no decisions needed
+## pediment family: no decisions needed
 
 | Package | Version | Status |
 |---|---|---|
@@ -25,7 +25,7 @@ done
 | pediment-utils | 1.0.0 | name free, publish as-is |
 | pediment-starlight | 1.0.0 | name free, publish as-is |
 
-## starlight family — naming decisions (DECIDED 2026-09-09)
+## starlight family: naming decisions (DECIDED 2026-09-09)
 
 All six plugins are published under the **`@wyatt` scope** to avoid every
 possible npm name collision (the audit found `starlight-katex` and
@@ -41,7 +41,7 @@ updated in each repo and pushed.
 | starlight-katex | `@wyatt/starlight-katex` | Renamed (unscoped name squatted), publishable |
 | starlight-multi-site | `@wyatt/starlight-multi-site` | Renamed; build fixed (`tsc -p tsconfig.build.json` emits `dist/index.js`), publishable |
 | starlight-progress | `@wyatt/starlight-progress` | Renamed (unscoped name squatted), publishable |
-| starlight-dse-test | — | Keep private — do not publish |
+| starlight-dse-test |; | Keep private; do not publish |
 | starlight-sites | `private: true` | Intentionally unpublished, keep |
 
 **One remaining site action:** the `@wyatt` scope must be registered on
@@ -70,7 +70,7 @@ for p in tokens components hooks utils starlight; do
 done
 ```
 
-**2. Publish the starlight family** (all six renamed to the `@wyatt` scope —
+**2. Publish the starlight family** (all six renamed to the `@wyatt` scope -
 decisions executed above; do not publish `dse-test`/`sites`):
 
 ```bash
@@ -100,9 +100,9 @@ cd /tmp && npm init -y >/dev/null && npm i pediment-tokens && ls node_modules/pe
 
 **4. crdt-demo / HN tie-in**
 
-The launch posts (see `community/` — HN, Reddit, awesome-lists) must link the
+The launch posts (see `community/`; HN, Reddit, awesome-lists) must link the
 **live demo URL**, not a repo-only CTA. Deploy first (see
-`../crdt-demo/DEPLOY.md` — Fly.io `fly deploy` is the fastest path, Render
+`../crdt-demo/DEPLOY.md`; Fly.io `fly deploy` is the fastest path, Render
 blueprint as alternative), confirm the health check:
 
 ```bash
@@ -110,5 +110,5 @@ curl -s -o /dev/null -w '%{http_code}' https://crdt-demo.fly.dev/   # expect 200
 ```
 
 then update every launch post to include the demo link (open-in-two-tabs
-collaborative editing is the hook — lead with it). Sequence: **deploy demo →
+collaborative editing is the hook; lead with it). Sequence: **deploy demo →
 verify 200 → publish packages → update posts → submit**.

@@ -36,7 +36,7 @@ This layer defines how depth and spacing work across the interface:
 
 ```css
 @theme {
-  /* Elevation tiers — single light source, top-left */
+  /* Elevation tiers; single light source, top-left */
   --shadow-elevation-0: 0 1px 2px rgba(0, 0, 0, 0.05);
   --shadow-elevation-1: 0 1px 3px rgba(0, 0, 0, 0.1), 0 1px 2px rgba(0, 0, 0, 0.06);
   --shadow-elevation-2: 0 4px 6px rgba(0, 0, 0, 0.1), 0 2px 4px rgba(0, 0, 0, 0.06);
@@ -51,7 +51,7 @@ This layer defines how depth and spacing work across the interface:
   --z-overlay: 500;
   --z-modal: 1000;
 
-  /* Fluid spacing — clamp() adapts to viewport */
+  /* Fluid spacing; clamp() adapts to viewport */
   --space-fluid-xs: clamp(0.25rem, 0.5vw, 0.5rem);
   --space-fluid-sm: clamp(0.5rem, 1vw, 1rem);
   --space-fluid-md: clamp(1rem, 2vw, 2rem);
