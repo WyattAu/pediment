@@ -26,3 +26,14 @@ in the estate-keys skill. Dogfood before writing: `gh search code --owner WyattA
 
 - (lessons that cost real debugging time)
 <!-- end hand-authored -->
+
+## Where the truth lives
+
+| Concern | File |
+|---|---|
+| Site build and integration config | `docs/astro.config.ts` |
+| Docs toolchain dependencies | `docs/package.json` |
+| Content collections | `docs/src/content/` |
+| CI gates for this repo | `.github/workflows/` |
+| Biome lint/format policy | `biome.json` |
+| Registry entry (tier, area, status) | `../engineering-standards/estate.yml` |

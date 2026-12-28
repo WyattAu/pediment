@@ -1,0 +1,10 @@
+# pediment
+
+> <!-- gen-agents-md v1 managed: begin (regenerate with scripts/gen-agents-md.py) --> Generated 2026-12-09 from engineering-standards/estate.yml.
+
+- [estate.yml](../engineering-standards/estate.yml)
+- [workflows](.github/workflows/)
+- [biome.json](biome.json)
+- [astro.config.ts](docs/astro.config.ts)
+- [package.json](docs/package.json)
+- [content](docs/src/content/)
